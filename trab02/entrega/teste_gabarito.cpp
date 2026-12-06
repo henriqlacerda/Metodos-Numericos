@@ -1,6 +1,5 @@
 // Testes com o gabarito do enunciado (dados padrão do Tema 1).
 // Uso: make teste && ./teste   (ou: make run-teste)
-// Enquanto os módulos não estiverem implementados, os testes aparecem como FALHOU.
 #include <cmath>
 #include <iostream>
 
